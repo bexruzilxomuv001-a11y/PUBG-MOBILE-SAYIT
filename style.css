@@ -1,0 +1,110 @@
+*{
+     box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+    font-family: monospace;
+}
+.container{
+    max-width: 1400px;
+    margin: 0% auto;
+    
+}
+.flex{
+     display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
+header{
+    background-color:#000000 ;
+    padding: 5px 0px; 
+}
+header a{
+     color: rgb(255, 255, 255);
+    font-size: 20px;
+}
+.b{
+    background-color: #F1A900;
+    width: 192px;
+    height: 82px;
+    font-size: 20px;
+}
+.b:hover{
+    color: white;
+    background-color: #ffbe27;
+}
+.d1{
+    display: flex;
+    justify-content: space-evenly;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    background-color: #222222;
+}
+h2{
+    text-align: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: white;
+    
+}
+
+body{
+    background-color: #000000;
+}
+.box {
+  height: 800px;
+  background-color: red;
+  background-image: url(./photo_2025-11-22_22-49-08.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+.box {
+  height: 600px;
+  background-color: red;
+  background-image: url(./photo_2025-11-22_22-49-08.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: top;
+}
+
+.btns {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+}
+.btn1{
+    width: 200px; 
+   font-size: 50px;
+   color:#000000 ;
+   background-color: #F1A900;
+   border: solid #F1A900;
+}
+.btn1:hover{
+    color: white;
+    background-color: #F1A90054;
+}
+.btn2{
+     width: 300px; 
+   font-size: 50px;
+   color:#ffffff ;
+   background-color: #000000;
+   margin-left: 50px;
+   text-align: center;
+   border: solid black;
+}
+.btn2:hover{
+    color: #fcfcfc;
+    background-color: #F1A90054;
+}
+.title{
+     color: #ffffff;
+    background-color: #F1A90054;
+    text-align: center;
+    border-radius: 20px;
+    padding: 20px 100px;
+}
+
